@@ -57,10 +57,11 @@ namespace Douane.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("Id,FirstName,LastName,HireDate,IdRole")] Employees employees)
+        public async Task<IActionResult> Create([Bind("Id,FirstName,LastName,HireDate")] Employees employees)
         {
             if (ModelState.IsValid)
             {
+                employees.IdRole = 2; // user
                 _context.Add(employees);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));

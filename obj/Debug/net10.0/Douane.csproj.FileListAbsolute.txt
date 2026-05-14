@@ -364,3 +364,4 @@
 /home/rastan/Documents/L3/dev/projet/Douane/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /home/rastan/Documents/L3/dev/projet/Douane/obj/Debug/net10.0/Douane.csproj.AssemblyReference.cache
 /home/rastan/Documents/L3/dev/projet/Douane/obj/Debug/net10.0/Douane.csproj.Up2Date
+/home/rastan/Documents/L3/dev/projet/Douane/obj/Debug/net10.0/Douane.sourcelink.json

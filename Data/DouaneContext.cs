@@ -16,5 +16,13 @@ namespace Douane.Data
 
         public DbSet<Douane.Models.Employees> Employees { get; set; } = default!;
         public DbSet<Douane.Models.Roles> Roles { get; set; } = default!;
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Roles>().HasData(
+                new Roles { Id = 1, Name = "Admin" },
+                new Roles { Id = 2, Name = "User" });
+        }
+
     }
 }
