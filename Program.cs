@@ -6,6 +6,7 @@ builder.Services.AddDbContext<DouaneContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DouaneContext") ?? throw new InvalidOperationException("Connection string 'DouaneContext' not found.")));
 
 // Add services to the container.
+builder.Services.AddSession();
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
@@ -19,6 +20,7 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.UseSession();
 app.UseRouting();
 
 app.UseAuthorization();

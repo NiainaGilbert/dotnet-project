@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/home/rastan/Documents/L3/dev/projet/Douane/Douane.csproj": {}
+    "/home/misa/code/dotnet/dotnet-project/Douane.csproj": {}
   },
   "projects": {
-    "/home/rastan/Documents/L3/dev/projet/Douane/Douane.csproj": {
+    "/home/misa/code/dotnet/dotnet-project/Douane.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/rastan/Documents/L3/dev/projet/Douane/Douane.csproj",
+        "projectUniqueName": "/home/misa/code/dotnet/dotnet-project/Douane.csproj",
         "projectName": "Douane",
-        "projectPath": "/home/rastan/Documents/L3/dev/projet/Douane/Douane.csproj",
-        "packagesPath": "/home/rastan/.nuget/packages/",
-        "outputPath": "/home/rastan/Documents/L3/dev/projet/Douane/obj/",
+        "projectPath": "/home/misa/code/dotnet/dotnet-project/Douane.csproj",
+        "packagesPath": "/home/misa/.nuget/packages/",
+        "outputPath": "/home/misa/code/dotnet/dotnet-project/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/rastan/.nuget/NuGet/NuGet.Config"
+          "/home/misa/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -68,6 +67,14 @@
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[10.0.2, )"
+            },
+            "NuGet.Packaging": {
+              "target": "Package",
+              "version": "[6.12.5, )"
+            },
+            "NuGet.Protocol": {
+              "target": "Package",
+              "version": "[6.12.5, )"
             }
           },
           "imports": [
@@ -89,7 +96,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.107/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/misa/Package/dotnet-sdk-10.0.108-linux-x64/sdk/10.0.108/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

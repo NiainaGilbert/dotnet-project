@@ -19,41 +19,45 @@ build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
 build_property.RootNamespace = Douane
 build_property.RootNamespace = Douane
-build_property.ProjectDir = /home/rastan/Documents/L3/dev/projet/Douane/
+build_property.ProjectDir = /home/misa/code/dotnet/dotnet-project/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = /home/rastan/Documents/L3/dev/projet/Douane
+build_property.MSBuildProjectDirectory = /home/misa/code/dotnet/dotnet-project
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/Home/Index.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/misa/code/dotnet/dotnet-project/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/Home/Privacy.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/Shared/Error.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/Shared/_ValidationScriptsPartial.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/_ViewImports.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/_ViewStart.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/rastan/Documents/L3/dev/projet/Douane/Views/Shared/_Layout.cshtml]
+[/home/misa/code/dotnet/dotnet-project/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-m1jirru2ci
